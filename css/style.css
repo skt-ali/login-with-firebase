@@ -1,0 +1,213 @@
+
+.wp12441sk-btn-div{
+margin-right: 10px;
+display: inline-block;
+}
+.wp12441sk-otp-btn {
+  width: 100%;
+  cursor: pointer;
+  height: 48px;
+  padding: 15px 28px;
+  line-height: 1;
+  font-family: inherit;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  outline: none;
+}
+
+.wp12441sk-modal {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 1000 !important; /* Sit on top */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%;
+  overflow:hidden; /* Enable scroll if needed */
+  background-color: rgb(0,0,0); /* Fallback color */
+  background-color: rgba(0, 0, 0, 0.527); /* Black w/ opacity */
+}
+
+/* Modal Content/Box */
+.wp12441sk-modal-box {
+  background-color: #fefefe;
+  margin: 8% auto; /* 15% from the top and centered */
+  width:310px; /* Could be more or less, depending on screen size */
+}
+.wp12441sk-modal-box h1{
+    font-size:30px;
+}
+.wp12441sk-modal-box .wp12441sk-modal-content{
+    padding:10px 20px;
+}
+
+.wp12441sk-modal-box .loader-img {
+  padding: 24px 25px 20px;
+}
+.wp12441sk-close-modal{
+  width: 20px;
+  height: 20px;
+  float:right;
+}
+/* The Close Button */
+.wp12441sk-close-modal span{
+  position: relative;
+  top: 10px;
+  right:10px;
+  right:-10px;
+  width: 20px;
+  height: 20px;
+  opacity: 0.3;
+  background-color: red;
+  
+}
+
+.wp12441sk-close-modal span:hover,
+.wp12441sk-close-modal span:focus {
+ opacity: 1;
+  cursor: pointer;
+}
+.wp12441sk-close-modal span:before, .wp12441sk-close-modal span:after {
+  position: absolute;
+  right: 5px;
+  content: ' ';
+  height: 16px;
+  width: 2px;
+  background-color: #333;
+}
+.wp12441sk-close-modal span:before {
+  transform: rotate(45deg);
+}
+.wp12441sk-close-modal span:after {
+  transform: rotate(-45deg);
+}
+
+
+.wp12441sk-modal-content h3 {
+  color: #212121;
+  margin: 0 0 16px;
+  font-family: inherit;
+  font-size: 16px !important;
+  font-weight: 600;
+  margin:8px 0;
+}
+.wp12441sk-modal-box p{
+    font-size: 13px !important;
+    margin:0;
+}
+
+.wp12441sk-otp-phone-wrapper{
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.wp12441sk-modal-box .wp12441sk-otp-phone-input {
+    color: #212121;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    height: 35px;
+    font-size: 15px;
+    box-shadow: none;
+    font-weight: 400;
+    -webkit-transition: border-color 0.2s ease;
+    -o-transition: border-color 0.2s ease;
+    transition: border-color 0.2s ease;
+    -webkit-appearance: none;
+    width:100%;
+}
+
+.wp12441sk-otp-submit-btn{
+  width: 50%;
+  border:none!important;
+  background-color: #1183ca!important;
+  border-radius: 20px!important;
+  padding-top: 10px!important;
+  padding-bottom: 10px!important;
+  color: white!important;
+  box-shadow: 0 1px 8px 0 rgba(0, 0, 0, 0.2), 0 1px 5px 0 rgba(0, 0, 0, 0.19);
+  transition: all 0.2s!important;
+
+}
+.wp12441sk-otp-submit-btn:hover{
+  border:none!important;
+  color: white!important;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.clear-both{
+  clear: both;
+}
+
+.wp12441sk-modal-content-otp{
+  padding:15px;
+  padding-top:20px ;
+  border: 1px solid #d5e0e9;
+  border-radius: 20px;
+  background-color: #f1f1e208;
+}
+
+.wp12441sk-otp-phone-wrapper #otp-btn{
+    padding:10px;
+}
+.wp12441sk-modal-content-otp .wp12441sk-form-control {
+  -webkit-transition: none;
+  transition: none;
+  width: 32px!important;
+  height: 32px!important;
+  text-align: center;
+  padding: 0px;
+  font-size: 14px;
+  border-radius: 5px;
+  border: none;
+  margin: 1px!important;
+  padding:12px 0;
+  }
+.wp12441sk-form-control:focus {
+  color: #3F4254;
+  background-color: #ffffff;
+  outline: 0;
+
+}
+
+.wp12441sk-form-control.form-control-solid {
+  outline-width: 0px;
+  outline-color: #a0ccf0;
+  outline-style: solid;
+  background-color: #d3dee9;
+  color: #3F4254;
+  transition: color 0.15s ease, background-color 0.15s ease, outline-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.wp12441sk-form-control.form-control-solid:active,
+.wp12441sk-form-control.form-control-solid.active,
+.wp12441sk-form-control.form-control-solid:focus,
+.wp12441sk-form-control.form-control-solid.focus {
+  outline-width: 2px;
+  background-color: #EBEDF3; 
+  color: #3F4254;
+  transition: color 0.15s ease, background-color 0.15s ease, outline-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+
+/* ------------------------------ Google authentication -------------------------*/
+
+
+.wp8303sk-modal {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 1; /* Sit on top */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  overflow: auto; /* Enable scroll if needed */
+  background-color: rgb(0,0,0); /* Fallback color */
+  background-color: rgba(0, 0, 0, 0.527); /* Black w/ opacity */
+}
+
+
+/* ------------------------------------  Setting Page --------------------------------*/
+
+.setting-page{
+  background-color: red;
+}
